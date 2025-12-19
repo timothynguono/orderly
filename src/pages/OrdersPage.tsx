@@ -1,26 +1,45 @@
-import React, { useMemo, useState } from 'react'
+import React, { useMemo, useState, useEffect } from 'react'
 import Layout from './_Layout'
 import Table from '../components/Table'
 import { mockApi } from '../services/mockApi'
 import Modal from '../components/Modal'
 import Badge from '../components/Badge'
+import Pagination from '../components/Pagination'
+import { useToast } from '../components/ToastProvider'
 
 export default function OrdersPage() {
   const [query, setQuery] = useState('')
   const [statusFilter, setStatusFilter] = useState('')
   const [selected, setSelected] = useState<any | null>(null)
+  const [orders, setOrders] = useState<any[]>(() => mockApi.getOrders())
+  const [page, setPage] = useState(1)
+  const pageSize = 10
+  const [sortBy, setSortBy] = useState<'date' | 'total'>('date')
+  const [sortDir, setSortDir] = useState<'asc' | 'desc'>('desc')
 
-  const raw = mockApi.getOrders()
+  useEffect(() => {
+    setOrders(mockApi.getOrders())
+  }, [])
 
-  const data = useMemo(() => {
-    let d = [...raw]
+  const filtered = useMemo(() => {
+    let d = [...orders]
     if (query) {
       const q = query.toLowerCase()
-      d = d.filter((o) => o.id.toLowerCase().includes(q) || (o.customerName || '').toLowerCase().includes(q))
+      d = d.filter((o) => o.id.toLowerCase().includes(q) || (o.customerId || '').toLowerCase().includes(q))
     }
     if (statusFilter) d = d.filter((o) => o.status === statusFilter)
-    return d.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-  }, [raw, query, statusFilter])
+    d.sort((a, b) => {
+      const mul = sortDir === 'asc' ? 1 : -1
+      if (sortBy === 'date') return mul * (new Date(a.date).getTime() - new Date(b.date).getTime())
+      return mul * ((a.total || 0) - (b.total || 0))
+    })
+    return d
+  }, [orders, query, statusFilter, sortBy, sortDir])
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize))
+  const paginated = filtered.slice((page - 1) * pageSize, page * pageSize)
+
+  const toast = useToast()
 
   const columns = [
     { key: 'id', title: 'Order ID' },
@@ -57,7 +76,20 @@ export default function OrdersPage() {
           </div>
         </div>
 
-        <Table columns={columns} data={data} />
+        <div className="flex items-center gap-2 mb-2">
+          <div className="text-sm text-gray-600 dark:text-gray-300">Sort:</div>
+          <select value={sortBy} onChange={(e) => setSortBy(e.target.value as any)} className="px-2 py-1 rounded border">
+            <option value="date">Date</option>
+            <option value="total">Total</option>
+          </select>
+          <select value={sortDir} onChange={(e) => setSortDir(e.target.value as any)} className="px-2 py-1 rounded border">
+            <option value="desc">Desc</option>
+            <option value="asc">Asc</option>
+          </select>
+        </div>
+
+        <Table columns={columns} data={paginated} />
+        <Pagination page={page} totalPages={totalPages} onPage={(p) => setPage(p)} />
 
         <Modal open={!!selected} onClose={() => setSelected(null)} title={selected ? `Order ${selected.id}` : ''}>
           {selected && (
@@ -73,10 +105,28 @@ export default function OrdersPage() {
                 </ul>
               </div>
               <div className="flex gap-2 mt-4">
-                <button className="px-3 py-2 bg-yellow-500 text-white rounded" onClick={() => {}}>
-                  Update status
+                <select className="px-2 py-1 border rounded" value={selected.status} onChange={(e) => setSelected({ ...selected, status: e.target.value })}>
+                  <option>Pending</option>
+                  <option>Paid</option>
+                  <option>Shipped</option>
+                  <option>Delivered</option>
+                  <option>Refunded</option>
+                </select>
+                <button className="px-3 py-2 bg-yellow-500 text-white rounded" onClick={() => {
+                  mockApi.updateOrder(selected)
+                  setOrders(mockApi.getOrders())
+                  toast.show('Order status updated', 'success')
+                  setSelected(null)
+                }}>
+                  Save
                 </button>
-                <button className="px-3 py-2 bg-red-500 text-white rounded" onClick={() => {}}>
+                <button className="px-3 py-2 bg-red-500 text-white rounded" onClick={() => {
+                  const updated = { ...selected, status: 'Refunded', fulfillmentStatus: 'Refunded' }
+                  mockApi.updateOrder(updated)
+                  setOrders(mockApi.getOrders())
+                  toast.show('Order refunded', 'success')
+                  setSelected(null)
+                }}>
                   Cancel / Refund
                 </button>
               </div>
