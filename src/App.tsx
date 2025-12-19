@@ -5,6 +5,8 @@ import OrdersPage from './pages/OrdersPage'
 import ProductsPage from './pages/ProductsPage'
 import CustomersPage from './pages/CustomersPage'
 import AnalyticsPage from './pages/AnalyticsPage'
+import SuppliersPage from './pages/SuppliersPage'
+import SettingsPage from './pages/SettingsPage'
 
 export default function App() {
   return (
@@ -15,6 +17,8 @@ export default function App() {
         <Route path="/products" element={<ProductsPage />} />
         <Route path="/customers" element={<CustomersPage />} />
         <Route path="/analytics" element={<AnalyticsPage />} />
+        <Route path="/suppliers" element={<SuppliersPage />} />
+        <Route path="/settings" element={<SettingsPage />} />
       </Routes>
     </div>
   )

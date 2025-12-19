@@ -1,6 +1,7 @@
 import productsSeed from '../data/sample-products.json'
 import ordersSeed from '../data/sample-orders.json'
 import customersSeed from '../data/sample-customers.json'
+import suppliersSeed from '../data/sample-suppliers.json'
 
 const STORAGE_KEY = 'orderly_data_v1'
 
@@ -8,6 +9,7 @@ type Data = {
   products: any[]
   orders: any[]
   customers: any[]
+  suppliers: any[]
 }
 
 function load(): Data {
@@ -18,6 +20,7 @@ function load(): Data {
     products: productsSeed,
     orders: ordersSeed,
     customers: customersSeed,
+    suppliers: suppliersSeed,
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(initial))
   return initial
@@ -26,6 +29,17 @@ function load(): Data {
 export const mockApi = {
   getProducts(): any[] {
     return load().products
+  },
+  getSuppliers(): any[] {
+    return load().suppliers
+  },
+  upsertSupplier(supplier: any) {
+    const data = load()
+    const idx = data.suppliers.findIndex((s) => s.id === supplier.id)
+    if (idx === -1) data.suppliers.push(supplier)
+    else data.suppliers[idx] = supplier
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data))
+    return supplier
   },
   getOrders(): any[] {
     return load().orders

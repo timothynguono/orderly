@@ -122,7 +122,7 @@ export default function OrdersPage() {
                 <button className="px-3 py-2 bg-yellow-500 text-white rounded" onClick={() => {
                   mockApi.updateOrder(selected)
                   setOrders(mockApi.getOrders())
-                  toast.show('Order status updated', 'success')
+                  toast.show('Order updated', 'success')
                   setSelected(null)
                 }}>
                   Save
@@ -136,6 +136,19 @@ export default function OrdersPage() {
                 }}>
                   Cancel / Refund
                 </button>
+                <div className="ml-3">
+                  <label className="text-xs">Fulfillment</label>
+                  <select value={selected.fulfillmentStatus} onChange={(e) => setSelected({ ...selected, fulfillmentStatus: e.target.value })} className="ml-2 px-2 py-1 border rounded">
+                    <option>Awaiting supplier</option>
+                    <option>In transit</option>
+                    <option>Delivered</option>
+                    <option>Returned</option>
+                  </select>
+                </div>
+                <div className="ml-3">
+                  <label className="text-xs">Shipping delay days</label>
+                  <input type="number" value={selected.shippingDelayDays || 0} onChange={(e) => setSelected({ ...selected, shippingDelayDays: Number(e.target.value) })} className="ml-2 px-2 py-1 border rounded w-20" />
+                </div>
               </div>
             </div>
           )}

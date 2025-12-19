@@ -1,0 +1,4 @@
+[
+  { "id": "sup_01", "name": "Acme Supplies", "country": "US", "avgDelayDays": 0 },
+  { "id": "sup_02", "name": "GreenGoods", "country": "CN", "avgDelayDays": 1 }
+]
