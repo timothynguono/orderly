@@ -1,0 +1,20 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Minimalist Watch",
+    "category": "Accessories",
+    "price": 79.99,
+    "stock": 120,
+    "status": "active",
+    "supplier": "Acme Supplies"
+  },
+  {
+    "id": "prod_002",
+    "name": "Eco Tote Bag",
+    "category": "Bags",
+    "price": 24.5,
+    "stock": 5,
+    "status": "active",
+    "supplier": "GreenGoods"
+  }
+]

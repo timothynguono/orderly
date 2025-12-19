@@ -1,0 +1,14 @@
+[
+  {
+    "id": "cus_001",
+    "name": "Ava Walker",
+    "email": "ava.walker@example.com",
+    "status": "Returning"
+  },
+  {
+    "id": "cus_002",
+    "name": "Liam Chen",
+    "email": "liam.chen@example.com",
+    "status": "New"
+  }
+]
