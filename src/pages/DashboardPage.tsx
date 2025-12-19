@@ -11,6 +11,7 @@ export default function DashboardPage() {
   const totalOrders = orders.length
   const pending = orders.filter((o) => o.status === 'Pending').length
   const activeProducts = products.filter((p) => p.status === 'active').length
+  const lowStock = products.filter((p: any) => p.stock <= 5).length
 
   return (
     <Layout>
@@ -22,6 +23,7 @@ export default function DashboardPage() {
           <KpiCard title="Total orders" value={`${totalOrders}`} />
           <KpiCard title="Pending orders" value={`${pending}`} />
           <KpiCard title="Active products" value={`${activeProducts}`} />
+          <KpiCard title="Low-stock alerts" value={`${lowStock}`} />
         </div>
       </div>
     </Layout>
