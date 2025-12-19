@@ -8,6 +8,7 @@
     "total": 79.99,
     "status": "Pending",
     "fulfillmentStatus": "Awaiting supplier",
+    "shippingDelayDays": 0,
     "date": "2025-12-18T10:30:00.000Z"
   },
   {
@@ -19,6 +20,7 @@
     "total": 49.0,
     "status": "Paid",
     "fulfillmentStatus": "In transit",
+    "shippingDelayDays": 2,
     "date": "2025-12-17T12:15:00.000Z"
   }
 ]

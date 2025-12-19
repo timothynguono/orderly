@@ -50,8 +50,13 @@ export default function OrdersPage() {
       key: 'status',
       title: 'Status',
       render: (r: any) => {
-        const color = r.status === 'Pending' ? 'yellow' : r.status === 'Paid' ? 'green' : 'gray'
-        return <Badge color={color}>{r.status}</Badge>
+          const color = r.status === 'Pending' ? 'yellow' : r.status === 'Paid' ? 'green' : 'gray'
+          return (
+            <div className="flex items-center gap-2">
+              <Badge color={color}>{r.status}</Badge>
+              {r.shippingDelayDays > 1 && <Badge color="red">+{r.shippingDelayDays}d delay</Badge>}
+            </div>
+          )
       },
     },
     { key: 'date', title: 'Date', render: (r: any) => new Date(r.date).toLocaleString() },
@@ -104,6 +109,8 @@ export default function OrdersPage() {
                   ))}
                 </ul>
               </div>
+              <div className="mb-3">Fulfillment: {selected.fulfillmentStatus}</div>
+              {selected.shippingDelayDays > 0 && <div className="mb-3 text-sm text-red-600">Shipping delay: {selected.shippingDelayDays} days</div>}
               <div className="flex gap-2 mt-4">
                 <select className="px-2 py-1 border rounded" value={selected.status} onChange={(e) => setSelected({ ...selected, status: e.target.value })}>
                   <option>Pending</option>
