@@ -1,32 +1,272 @@
 [
-  { "id": "prod_001", "name": "Minimalist Watch", "category": "Accessories", "price": 79.99, "stock": 120, "status": "active", "supplier": "Acme Supplies" },
-  { "id": "prod_002", "name": "Eco Tote Bag", "category": "Bags", "price": 24.5, "stock": 50, "status": "active", "supplier": "GreenGoods" },
-  { "id": "prod_003", "name": "Wireless Earbuds", "category": "Electronics", "price": 129.99, "stock": 200, "status": "active", "supplier": "NorthStar Trading" },
-  { "id": "prod_004", "name": "Ceramic Mug", "category": "Home", "price": 12.0, "stock": 340, "status": "active", "supplier": "Pacific Imports" },
-  { "id": "prod_005", "name": "Organic Cotton Tee", "category": "Apparel", "price": 19.99, "stock": 150, "status": "active", "supplier": "EuroParts" },
-  { "id": "prod_006", "name": "Stainless Steel Water Bottle", "category": "Accessories", "price": 29.99, "stock": 220, "status": "active", "supplier": "Sunrise Co" },
-  { "id": "prod_007", "name": "Desk Lamp", "category": "Home", "price": 45.0, "stock": 80, "status": "active", "supplier": "Harbor Goods" },
-  { "id": "prod_008", "name": "Yoga Mat", "category": "Sports", "price": 35.5, "stock": 140, "status": "active", "supplier": "Seoul Supplies" },
-  { "id": "prod_009", "name": "Noise-Cancelling Headphones", "category": "Electronics", "price": 249.0, "stock": 60, "status": "active", "supplier": "Mumbai Traders" },
-  { "id": "prod_010", "name": "Bluetooth Speaker", "category": "Electronics", "price": 89.99, "stock": 130, "status": "active", "supplier": "Sydney Export" },
-  { "id": "prod_011", "name": "Travel Backpack", "category": "Bags", "price": 69.99, "stock": 90, "status": "active", "supplier": "Maple Distributors" },
-  { "id": "prod_012", "name": "Running Shoes", "category": "Apparel", "price": 119.5, "stock": 70, "status": "active", "supplier": "Nordic Supplies" },
-  { "id": "prod_013", "name": "LED Monitor 24in", "category": "Electronics", "price": 159.99, "stock": 45, "status": "active", "supplier": "Iberia Goods" },
-  { "id": "prod_014", "name": "Kitchen Knife Set", "category": "Home", "price": 89.99, "stock": 60, "status": "active", "supplier": "Lisbon Traders" },
-  { "id": "prod_015", "name": "Wireless Charger", "category": "Electronics", "price": 29.99, "stock": 300, "status": "active", "supplier": "Baltic Shipping" },
-  { "id": "prod_016", "name": "Cotton Baby Blanket", "category": "Kids", "price": 34.0, "stock": 110, "status": "active", "supplier": "Delta Components" },
-  { "id": "prod_017", "name": "Scented Candle", "category": "Home", "price": 15.0, "stock": 260, "status": "active", "supplier": "Atlas Distributors" },
-  { "id": "prod_018", "name": "Action Camera", "category": "Electronics", "price": 199.0, "stock": 40, "status": "active", "supplier": "Cairo Imports" },
-  { "id": "prod_019", "name": "Gaming Mouse", "category": "Electronics", "price": 49.99, "stock": 180, "status": "active", "supplier": "Zenith Asia" },
-  { "id": "prod_020", "name": "Leather Belt", "category": "Apparel", "price": 39.0, "stock": 150, "status": "active", "supplier": "Alpine Sourcing" },
-  { "id": "prod_021", "name": "Herbal Shampoo", "category": "Beauty", "price": 12.5, "stock": 220, "status": "active", "supplier": "Desert Supplies" },
-  { "id": "prod_022", "name": "Smart Thermostat", "category": "Electronics", "price": 149.99, "stock": 35, "status": "active", "supplier": "Baltimore Goods" },
-  { "id": "prod_023", "name": "Kids Puzzle", "category": "Kids", "price": 14.99, "stock": 200, "status": "active", "supplier": "Capri Traders" },
-  { "id": "prod_024", "name": "Silk Scarf", "category": "Apparel", "price": 49.0, "stock": 95, "status": "active", "supplier": "Seine Distribution" },
-  { "id": "prod_025", "name": "Ceramic Planter", "category": "Home", "price": 22.0, "stock": 120, "status": "active", "supplier": "Vega Supply" },
-  { "id": "prod_026", "name": "Portable SSD 1TB", "category": "Electronics", "price": 119.99, "stock": 75, "status": "active", "supplier": "Orion Manufacturing" },
-  { "id": "prod_027", "name": "Foam Roller", "category": "Sports", "price": 25.0, "stock": 140, "status": "active", "supplier": "Summit Sourcing" },
-  { "id": "prod_028", "name": "Photo Frame Set", "category": "Home", "price": 18.5, "stock": 160, "status": "active", "supplier": "Coral Bay Exports" },
-  { "id": "prod_029", "name": "Insulated Lunch Box", "category": "Accessories", "price": 27.0, "stock": 130, "status": "active", "supplier": "Evergreen Traders" },
-  { "id": "prod_030", "name": "Cable Organizer", "category": "Accessories", "price": 9.99, "stock": 500, "status": "active", "supplier": "Prime Components" }
+  {
+    "id": "prod_001",
+    "name": "Minimalist Watch",
+    "category": "Accessories",
+    "price": 79.99,
+    "stock": 120,
+    "status": "active",
+    "supplier": "Acme Supplies"
+  },
+  {
+    "id": "prod_002",
+    "name": "Eco Tote Bag",
+    "category": "Bags",
+    "price": 24.5,
+    "stock": 50,
+    "status": "active",
+    "supplier": "GreenGoods"
+  },
+  {
+    "id": "prod_003",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 129.99,
+    "stock": 200,
+    "status": "active",
+    "supplier": "NorthStar Trading"
+  },
+  {
+    "id": "prod_004",
+    "name": "Ceramic Mug",
+    "category": "Home",
+    "price": 12.0,
+    "stock": 340,
+    "status": "active",
+    "supplier": "Pacific Imports"
+  },
+  {
+    "id": "prod_005",
+    "name": "Organic Cotton Tee",
+    "category": "Apparel",
+    "price": 19.99,
+    "stock": 150,
+    "status": "active",
+    "supplier": "EuroParts"
+  },
+  {
+    "id": "prod_006",
+    "name": "Stainless Steel Water Bottle",
+    "category": "Accessories",
+    "price": 29.99,
+    "stock": 220,
+    "status": "active",
+    "supplier": "Sunrise Co"
+  },
+  {
+    "id": "prod_007",
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price": 45.0,
+    "stock": 80,
+    "status": "active",
+    "supplier": "Harbor Goods"
+  },
+  {
+    "id": "prod_008",
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 35.5,
+    "stock": 140,
+    "status": "active",
+    "supplier": "Seoul Supplies"
+  },
+  {
+    "id": "prod_009",
+    "name": "Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "price": 249.0,
+    "stock": 60,
+    "status": "active",
+    "supplier": "Mumbai Traders"
+  },
+  {
+    "id": "prod_010",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 89.99,
+    "stock": 130,
+    "status": "active",
+    "supplier": "Sydney Export"
+  },
+  {
+    "id": "prod_011",
+    "name": "Travel Backpack",
+    "category": "Bags",
+    "price": 69.99,
+    "stock": 90,
+    "status": "active",
+    "supplier": "Maple Distributors"
+  },
+  {
+    "id": "prod_012",
+    "name": "Running Shoes",
+    "category": "Apparel",
+    "price": 119.5,
+    "stock": 70,
+    "status": "active",
+    "supplier": "Nordic Supplies"
+  },
+  {
+    "id": "prod_013",
+    "name": "LED Monitor 24in",
+    "category": "Electronics",
+    "price": 159.99,
+    "stock": 45,
+    "status": "active",
+    "supplier": "Iberia Goods"
+  },
+  {
+    "id": "prod_014",
+    "name": "Kitchen Knife Set",
+    "category": "Home",
+    "price": 89.99,
+    "stock": 60,
+    "status": "active",
+    "supplier": "Lisbon Traders"
+  },
+  {
+    "id": "prod_015",
+    "name": "Wireless Charger",
+    "category": "Electronics",
+    "price": 29.99,
+    "stock": 300,
+    "status": "active",
+    "supplier": "Baltic Shipping"
+  },
+  {
+    "id": "prod_016",
+    "name": "Cotton Baby Blanket",
+    "category": "Kids",
+    "price": 34.0,
+    "stock": 110,
+    "status": "active",
+    "supplier": "Delta Components"
+  },
+  {
+    "id": "prod_017",
+    "name": "Scented Candle",
+    "category": "Home",
+    "price": 15.0,
+    "stock": 260,
+    "status": "active",
+    "supplier": "Atlas Distributors"
+  },
+  {
+    "id": "prod_018",
+    "name": "Action Camera",
+    "category": "Electronics",
+    "price": 199.0,
+    "stock": 40,
+    "status": "active",
+    "supplier": "Cairo Imports"
+  },
+  {
+    "id": "prod_019",
+    "name": "Gaming Mouse",
+    "category": "Electronics",
+    "price": 49.99,
+    "stock": 180,
+    "status": "active",
+    "supplier": "Zenith Asia"
+  },
+  {
+    "id": "prod_020",
+    "name": "Leather Belt",
+    "category": "Apparel",
+    "price": 39.0,
+    "stock": 150,
+    "status": "active",
+    "supplier": "Alpine Sourcing"
+  },
+  {
+    "id": "prod_021",
+    "name": "Herbal Shampoo",
+    "category": "Beauty",
+    "price": 12.5,
+    "stock": 220,
+    "status": "active",
+    "supplier": "Desert Supplies"
+  },
+  {
+    "id": "prod_022",
+    "name": "Smart Thermostat",
+    "category": "Electronics",
+    "price": 149.99,
+    "stock": 35,
+    "status": "active",
+    "supplier": "Baltimore Goods"
+  },
+  {
+    "id": "prod_023",
+    "name": "Kids Puzzle",
+    "category": "Kids",
+    "price": 14.99,
+    "stock": 200,
+    "status": "active",
+    "supplier": "Capri Traders"
+  },
+  {
+    "id": "prod_024",
+    "name": "Silk Scarf",
+    "category": "Apparel",
+    "price": 49.0,
+    "stock": 95,
+    "status": "active",
+    "supplier": "Seine Distribution"
+  },
+  {
+    "id": "prod_025",
+    "name": "Ceramic Planter",
+    "category": "Home",
+    "price": 22.0,
+    "stock": 120,
+    "status": "active",
+    "supplier": "Vega Supply"
+  },
+  {
+    "id": "prod_026",
+    "name": "Portable SSD 1TB",
+    "category": "Electronics",
+    "price": 119.99,
+    "stock": 75,
+    "status": "active",
+    "supplier": "Orion Manufacturing"
+  },
+  {
+    "id": "prod_027",
+    "name": "Foam Roller",
+    "category": "Sports",
+    "price": 25.0,
+    "stock": 140,
+    "status": "active",
+    "supplier": "Summit Sourcing"
+  },
+  {
+    "id": "prod_028",
+    "name": "Photo Frame Set",
+    "category": "Home",
+    "price": 18.5,
+    "stock": 160,
+    "status": "active",
+    "supplier": "Coral Bay Exports"
+  },
+  {
+    "id": "prod_029",
+    "name": "Insulated Lunch Box",
+    "category": "Accessories",
+    "price": 27.0,
+    "stock": 130,
+    "status": "active",
+    "supplier": "Evergreen Traders"
+  },
+  {
+    "id": "prod_030",
+    "name": "Cable Organizer",
+    "category": "Accessories",
+    "price": 9.99,
+    "stock": 500,
+    "status": "active",
+    "supplier": "Prime Components"
+  }
 ]

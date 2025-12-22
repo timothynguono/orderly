@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 
 export default function KpiCard({
   title,
@@ -7,11 +7,11 @@ export default function KpiCard({
   className,
   icon,
 }: {
-  title: string
-  value: string
-  delta?: string
-  className?: string
-  icon?: React.ReactNode
+  title: string;
+  value: string;
+  delta?: string;
+  className?: string;
+  icon?: React.ReactNode;
 }) {
   return (
     <div
@@ -19,7 +19,11 @@ export default function KpiCard({
     >
       <div className="flex items-center space-x-4">
         {/* Icon slot */}
-        {icon ? <div className="flex-shrink-0" aria-hidden>{icon}</div> : null}
+        {icon ? (
+          <div className="flex-shrink-0" aria-hidden>
+            {icon}
+          </div>
+        ) : null}
 
         <div className="flex-1">
           <div className="text-sm text-gray-500 dark:text-gray-400">{title}</div>
@@ -28,5 +32,5 @@ export default function KpiCard({
         </div>
       </div>
     </div>
-  )
+  );
 }

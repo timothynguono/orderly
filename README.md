@@ -9,7 +9,7 @@ Orderly is a lightweight admin dashboard prototype for a fictional dropshipping 
 1. Clone, install, and run:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/timothynguono/orderly
 cd orderly
 npm install
 npm run dev
@@ -27,29 +27,23 @@ npm run dev
 
 ---
 
-## Preview 👀
+## Preview
 
-Add a screenshot at `docs/screenshot-dashboard.png`. Example markdown:
-
-![Dashboard preview](docs/screenshot-dashboard.png)
-
-To include a demo video, add `docs/demo.mp4` and embed it:
-
-<video src="docs/demo.mp4" controls width="800">Your browser does not support the video tag.</video>
+![Controlly Dashboard Preview](./assets/dashboard-preview.png)
 
 ---
 
-## Key features (implemented) ✅
+## Live UI Demo
 
-- Responsive dashboard with multiple KPI cards sized to better fill the viewport
-- Unique transparent SVG icons used for KPIs (`src/components/icons.tsx`)
-- Fixed, scrollable side navigation (`src/pages/_Layout.tsx`)
+![Controlly Dashboard Preview](./assets/demo.gif)
+
+## Key features 
+
+- Responsive dashboard with multiple KPI cards
 - Orders: search, filter, sort, detail modal, and pagination (`src/pages/OrdersPage.tsx`)
 - Products: CRUD modal, low-stock indicators, and pagination (`src/pages/ProductsPage.tsx`)
 - Customers & Suppliers: listings and pagination; suppliers are editable (`src/pages/CustomersPage.tsx`, `src/pages/SuppliersPage.tsx`)
 - Charts & analytics using Chart.js (`src/pages/AnalyticsPage.tsx`, `src/components/ChartWrapper.tsx`)
-- Sample data expanded to 30+ entries per dataset (`src/data/sample-*.json`)
-- Local dev tooling: ESLint and TypeScript checks (both run clean in this branch)
 
 ---
 
@@ -82,7 +76,7 @@ To include a demo video, add `docs/demo.mp4` and embed it:
 
 - Rapid prototyping and design validation for admin tooling
 - Teaching or demoing React + Tailwind + Chart.js workflows
-- Starting point for  internal MVP once a secure backend is added
+- Starting point for internal MVP once a secure backend is added
 
 ---
 
@@ -92,10 +86,3 @@ Contributions are welcome. A few suggestions to keep the codebase tidy:
 
 - Run `npm run lint` and `npm run typecheck` before pushing changes.
 - Follow the existing component patterns and prefer small, focused commits.
-
-If you want me to:
-- add an actual dashboard screenshot and short demo recording to `docs/`,
-- or convert the project to fully typed models (remove `no-explicit-any` disables),
-- or add server-side pagination and example API stubs — tell me which and I'll implement it.
-
----

@@ -1,12 +1,12 @@
-import React from 'react'
-import { Routes, Route } from 'react-router-dom'
-import DashboardPage from './pages/DashboardPage'
-import OrdersPage from './pages/OrdersPage'
-import ProductsPage from './pages/ProductsPage'
-import CustomersPage from './pages/CustomersPage'
-import AnalyticsPage from './pages/AnalyticsPage'
-import SuppliersPage from './pages/SuppliersPage'
-import SettingsPage from './pages/SettingsPage'
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import DashboardPage from './pages/DashboardPage';
+import OrdersPage from './pages/OrdersPage';
+import ProductsPage from './pages/ProductsPage';
+import CustomersPage from './pages/CustomersPage';
+import AnalyticsPage from './pages/AnalyticsPage';
+import SuppliersPage from './pages/SuppliersPage';
+import SettingsPage from './pages/SettingsPage';
 
 export default function App() {
   return (
@@ -21,5 +21,5 @@ export default function App() {
         <Route path="/settings" element={<SettingsPage />} />
       </Routes>
     </div>
-  )
+  );
 }

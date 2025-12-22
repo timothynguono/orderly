@@ -1,3 +1,3 @@
 export function generateId(prefix = 'prod') {
-  return `${prefix}_${Date.now().toString(36)}`
+  return `${prefix}_${Date.now().toString(36)}`;
 }
