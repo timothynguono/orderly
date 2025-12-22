@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Layout from './_Layout'
 import Table from '../components/Table'
+import Pagination from '../components/Pagination'
 import Modal from '../components/Modal'
 import Badge from '../components/Badge'
 import ProductForm from '../components/ProductForm'
@@ -13,6 +15,8 @@ export default function ProductsPage() {
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<any | null>(null)
   const [isNew, setIsNew] = useState(false)
+  const [page, setPage] = useState(1)
+  const pageSize = 10
   const toast = useToast()
   const LOW_STOCK_THRESHOLD = 5
 
@@ -26,6 +30,14 @@ export default function ProductsPage() {
     }
     return p
   }, [products, query])
+
+  // pagination
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize))
+  const paginated = filtered.slice((page - 1) * pageSize, page * pageSize)
+
+  // reset page when query changes or products list changes
+  React.useEffect(() => setPage(1), [query])
+  React.useEffect(() => setPage((p) => Math.min(p, totalPages)), [totalPages])
 
   const columns = [
     { key: 'name', title: 'Name', render: (r: any) => r.name },
@@ -89,7 +101,8 @@ export default function ProductsPage() {
 
         <div className="mb-4 text-sm text-gray-600 dark:text-gray-300">Low stock: <strong>{lowStock}</strong> • Out of stock: <strong>{outOfStock}</strong></div>
 
-        <Table columns={columns} data={filtered} />
+        <Table columns={columns} data={paginated} />
+        <Pagination page={page} totalPages={totalPages} onPage={(p: number) => setPage(p)} />
 
         <Modal open={!!selected} onClose={() => setSelected(null)} title={selected ? (isNew ? 'Add product' : `Edit ${selected.name}`) : ''}>
           {selected && <ProductForm product={selected} onSave={handleSave} onCancel={() => setSelected(null)} />}

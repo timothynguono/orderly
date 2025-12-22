@@ -18,8 +18,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   )
 
   return (
-    <div className="min-h-screen flex">
-      <aside className="w-64 bg-white dark:bg-gray-800 border-r border-gray-100 dark:border-gray-700 p-4"> 
+    <div className="min-h-screen">
+      <aside className="fixed left-0 top-0 h-screen w-64 bg-white dark:bg-gray-800 border-r border-gray-100 dark:border-gray-700 p-4 overflow-auto">
         <div className="flex items-center justify-between mb-6">
           <div className="text-xl font-bold">Orderly</div>
           <button onClick={() => setDark((d) => !d)} className="text-sm px-2 py-1 rounded bg-gray-100 dark:bg-gray-700">{dark ? 'Light' : 'Dark'}</button>
@@ -34,7 +34,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           {link('/settings', 'Settings')}
         </nav>
       </aside>
-      <main className="flex-1 p-6">{children}</main>
+      <main className="ml-64 p-6">{children}</main>
     </div>
   )
 }

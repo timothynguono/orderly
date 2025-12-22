@@ -1,6 +1,8 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useState } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Layout from './_Layout'
 import Table from '../components/Table'
+import Pagination from '../components/Pagination'
 import Modal from '../components/Modal'
 import { mockApi } from '../services/mockApi'
 import { useToast } from '../components/ToastProvider'
@@ -12,6 +14,13 @@ export default function SuppliersPage() {
   const toast = useToast()
 
   useEffect(() => setSuppliers(mockApi.getSuppliers()), [])
+  const [page, setPage] = useState(1)
+  const pageSize = 10
+
+  const totalPages = Math.max(1, Math.ceil(suppliers.length / pageSize))
+  const paginated = suppliers.slice((page - 1) * pageSize, page * pageSize)
+
+  React.useEffect(() => setPage((p) => Math.min(p, totalPages)), [totalPages])
 
   const products = mockApi.getProducts()
 
@@ -47,7 +56,8 @@ export default function SuppliersPage() {
           </div>
         </div>
 
-        <Table columns={columns} data={suppliers} />
+        <Table columns={columns} data={paginated} />
+        <Pagination page={page} totalPages={totalPages} onPage={(p: number) => setPage(p)} />
 
         <Modal open={!!selected} onClose={() => setSelected(null)} title={selected ? (isNew ? 'Add supplier' : `Edit ${selected.name}`) : ''}>
           {selected && (

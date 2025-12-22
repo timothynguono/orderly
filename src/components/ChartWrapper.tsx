@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { Chart, registerables } from 'chart.js'
 Chart.register(...registerables)
 

@@ -1,26 +1,32 @@
 [
-  {
-    "id": "ord_1001",
-    "customerId": "cus_001",
-    "items": [
-      { "productId": "prod_001", "name": "Minimalist Watch", "quantity": 1, "price": 79.99 }
-    ],
-    "total": 79.99,
-    "status": "Pending",
-    "fulfillmentStatus": "Awaiting supplier",
-    "shippingDelayDays": 0,
-    "date": "2025-12-18T10:30:00.000Z"
-  },
-  {
-    "id": "ord_1002",
-    "customerId": "cus_002",
-    "items": [
-      { "productId": "prod_002", "name": "Eco Tote Bag", "quantity": 2, "price": 24.5 }
-    ],
-    "total": 49.0,
-    "status": "Paid",
-    "fulfillmentStatus": "In transit",
-    "shippingDelayDays": 2,
-    "date": "2025-12-17T12:15:00.000Z"
-  }
+  { "id": "ord_1001", "customerId": "cus_001", "items": [ { "productId": "prod_001", "name": "Minimalist Watch", "quantity": 1, "price": 79.99 } ], "total": 79.99, "status": "Pending", "fulfillmentStatus": "Awaiting supplier", "shippingDelayDays": 0, "date": "2025-12-18T10:30:00.000Z" },
+  { "id": "ord_1002", "customerId": "cus_002", "items": [ { "productId": "prod_002", "name": "Eco Tote Bag", "quantity": 2, "price": 24.5 } ], "total": 49.0, "status": "Paid", "fulfillmentStatus": "In transit", "shippingDelayDays": 2, "date": "2025-12-17T12:15:00.000Z" },
+  { "id": "ord_1003", "customerId": "cus_003", "items": [ { "productId": "prod_003", "name": "Wireless Earbuds", "quantity": 1, "price": 129.99 } ], "total": 129.99, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 1, "date": "2025-12-10T09:00:00.000Z" },
+  { "id": "ord_1004", "customerId": "cus_004", "items": [ { "productId": "prod_004", "name": "Ceramic Mug", "quantity": 4, "price": 12.0 } ], "total": 48.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-11-30T14:22:00.000Z" },
+  { "id": "ord_1005", "customerId": "cus_005", "items": [ { "productId": "prod_005", "name": "Organic Cotton Tee", "quantity": 3, "price": 19.99 } ], "total": 59.97, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 1, "date": "2025-11-25T08:45:00.000Z" },
+  { "id": "ord_1006", "customerId": "cus_006", "items": [ { "productId": "prod_006", "name": "Stainless Steel Water Bottle", "quantity": 2, "price": 29.99 } ], "total": 59.98, "status": "Pending", "fulfillmentStatus": "Awaiting supplier", "shippingDelayDays": 2, "date": "2025-11-20T16:12:00.000Z" },
+  { "id": "ord_1007", "customerId": "cus_007", "items": [ { "productId": "prod_007", "name": "Desk Lamp", "quantity": 1, "price": 45.0 } ], "total": 45.0, "status": "Paid", "fulfillmentStatus": "In transit", "shippingDelayDays": 2, "date": "2025-11-18T11:00:00.000Z" },
+  { "id": "ord_1008", "customerId": "cus_008", "items": [ { "productId": "prod_008", "name": "Yoga Mat", "quantity": 1, "price": 35.5 } ], "total": 35.5, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-11-15T07:30:00.000Z" },
+  { "id": "ord_1009", "customerId": "cus_009", "items": [ { "productId": "prod_009", "name": "Noise-Cancelling Headphones", "quantity": 1, "price": 249.0 } ], "total": 249.0, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 3, "date": "2025-10-28T13:15:00.000Z" },
+  { "id": "ord_1010", "customerId": "cus_010", "items": [ { "productId": "prod_010", "name": "Bluetooth Speaker", "quantity": 2, "price": 89.99 } ], "total": 179.98, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 1, "date": "2025-10-22T18:40:00.000Z" },
+  { "id": "ord_1011", "customerId": "cus_011", "items": [ { "productId": "prod_011", "name": "Travel Backpack", "quantity": 1, "price": 69.99 } ], "total": 69.99, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 2, "date": "2025-10-15T10:00:00.000Z" },
+  { "id": "ord_1012", "customerId": "cus_012", "items": [ { "productId": "prod_012", "name": "Running Shoes", "quantity": 1, "price": 119.5 } ], "total": 119.5, "status": "Paid", "fulfillmentStatus": "In transit", "shippingDelayDays": 3, "date": "2025-10-10T09:30:00.000Z" },
+  { "id": "ord_1013", "customerId": "cus_013", "items": [ { "productId": "prod_013", "name": "LED Monitor 24in", "quantity": 1, "price": 159.99 } ], "total": 159.99, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-09-30T12:00:00.000Z" },
+  { "id": "ord_1014", "customerId": "cus_014", "items": [ { "productId": "prod_014", "name": "Kitchen Knife Set", "quantity": 1, "price": 89.99 } ], "total": 89.99, "status": "Cancelled", "fulfillmentStatus": "Cancelled", "shippingDelayDays": 0, "date": "2025-09-25T14:20:00.000Z" },
+  { "id": "ord_1015", "customerId": "cus_015", "items": [ { "productId": "prod_015", "name": "Wireless Charger", "quantity": 3, "price": 29.99 } ], "total": 89.97, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 1, "date": "2025-09-13T09:50:00.000Z" },
+  { "id": "ord_1016", "customerId": "cus_016", "items": [ { "productId": "prod_016", "name": "Cotton Baby Blanket", "quantity": 2, "price": 34.0 } ], "total": 68.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-09-08T15:10:00.000Z" },
+  { "id": "ord_1017", "customerId": "cus_017", "items": [ { "productId": "prod_017", "name": "Scented Candle", "quantity": 5, "price": 15.0 } ], "total": 75.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-08-30T11:05:00.000Z" },
+  { "id": "ord_1018", "customerId": "cus_018", "items": [ { "productId": "prod_018", "name": "Action Camera", "quantity": 1, "price": 199.0 } ], "total": 199.0, "status": "Paid", "fulfillmentStatus": "In transit", "shippingDelayDays": 4, "date": "2025-08-21T13:45:00.000Z" },
+  { "id": "ord_1019", "customerId": "cus_019", "items": [ { "productId": "prod_019", "name": "Gaming Mouse", "quantity": 2, "price": 49.99 } ], "total": 99.98, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 1, "date": "2025-08-11T10:20:00.000Z" },
+  { "id": "ord_1020", "customerId": "cus_020", "items": [ { "productId": "prod_020", "name": "Leather Belt", "quantity": 1, "price": 39.0 } ], "total": 39.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-07-30T09:00:00.000Z" },
+  { "id": "ord_1021", "customerId": "cus_021", "items": [ { "productId": "prod_021", "name": "Herbal Shampoo", "quantity": 4, "price": 12.5 } ], "total": 50.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-07-21T08:45:00.000Z" },
+  { "id": "ord_1022", "customerId": "cus_022", "items": [ { "productId": "prod_022", "name": "Smart Thermostat", "quantity": 1, "price": 149.99 } ], "total": 149.99, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 2, "date": "2025-07-12T14:00:00.000Z" },
+  { "id": "ord_1023", "customerId": "cus_023", "items": [ { "productId": "prod_023", "name": "Kids Puzzle", "quantity": 3, "price": 14.99 } ], "total": 44.97, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-06-28T10:30:00.000Z" },
+  { "id": "ord_1024", "customerId": "cus_024", "items": [ { "productId": "prod_024", "name": "Silk Scarf", "quantity": 1, "price": 49.0 } ], "total": 49.0, "status": "Refunded", "fulfillmentStatus": "Returned", "shippingDelayDays": 0, "date": "2025-06-15T16:00:00.000Z" },
+  { "id": "ord_1025", "customerId": "cus_025", "items": [ { "productId": "prod_025", "name": "Ceramic Planter", "quantity": 2, "price": 22.0 } ], "total": 44.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 1, "date": "2025-06-05T12:10:00.000Z" },
+  { "id": "ord_1026", "customerId": "cus_026", "items": [ { "productId": "prod_026", "name": "Portable SSD 1TB", "quantity": 1, "price": 119.99 } ], "total": 119.99, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 2, "date": "2025-05-25T09:40:00.000Z" },
+  { "id": "ord_1027", "customerId": "cus_027", "items": [ { "productId": "prod_027", "name": "Foam Roller", "quantity": 2, "price": 25.0 } ], "total": 50.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-05-10T11:11:00.000Z" },
+  { "id": "ord_1028", "customerId": "cus_028", "items": [ { "productId": "prod_028", "name": "Photo Frame Set", "quantity": 1, "price": 18.5 }, { "productId": "prod_030", "name": "Cable Organizer", "quantity": 2, "price": 9.99 } ], "total": 38.48, "status": "Paid", "fulfillmentStatus": "In transit", "shippingDelayDays": 1, "date": "2025-04-29T13:33:00.000Z" },
+  { "id": "ord_1029", "customerId": "cus_029", "items": [ { "productId": "prod_029", "name": "Insulated Lunch Box", "quantity": 1, "price": 27.0 } ], "total": 27.0, "status": "Paid", "fulfillmentStatus": "Delivered", "shippingDelayDays": 0, "date": "2025-04-20T08:00:00.000Z" },
+  { "id": "ord_1030", "customerId": "cus_030", "items": [ { "productId": "prod_005", "name": "Organic Cotton Tee", "quantity": 2, "price": 19.99 }, { "productId": "prod_011", "name": "Travel Backpack", "quantity": 1, "price": 69.99 } ], "total": 109.97, "status": "Paid", "fulfillmentStatus": "Shipped", "shippingDelayDays": 2, "date": "2025-04-12T10:00:00.000Z" }
 ]

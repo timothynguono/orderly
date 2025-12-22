@@ -1,4 +1,5 @@
 import React from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 type Column<T> = {
   key: string
@@ -27,8 +28,7 @@ export default function Table<T extends { id: string }>(props: {
             <tr key={row.id} className="hover:bg-gray-50 dark:hover:bg-gray-700">
               {columns.map((c) => (
                 <td key={c.key} className="px-4 py-3 border-b border-gray-50 dark:border-gray-700 align-top">
-                  {c.render ? c.render(row) : // @ts-ignore
-                  (row as any)[c.key]}
+                  {c.render ? c.render(row) : (row as any)[c.key]}
                 </td>
               ))}
             </tr>

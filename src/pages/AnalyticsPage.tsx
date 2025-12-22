@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Layout from './_Layout'
 import ChartWrapper from '../components/ChartWrapper'
 import { mockApi } from '../services/mockApi'
@@ -6,7 +7,6 @@ import DateRangeSelector from '../components/DateRangeSelector'
 
 export default function AnalyticsPage() {
   const orders = mockApi.getOrders()
-  const products = mockApi.getProducts()
   const [rangeDays, setRangeDays] = useState(30)
 
   const cutoff = useMemo(() => {

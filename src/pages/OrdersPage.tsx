@@ -1,4 +1,5 @@
 import React, { useMemo, useState, useEffect } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Layout from './_Layout'
 import Table from '../components/Table'
 import { mockApi } from '../services/mockApi'

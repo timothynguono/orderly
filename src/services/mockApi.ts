@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import productsSeed from '../data/sample-products.json'
 import ordersSeed from '../data/sample-orders.json'
 import customersSeed from '../data/sample-customers.json'

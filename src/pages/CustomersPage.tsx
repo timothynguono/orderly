@@ -1,11 +1,20 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useState } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Layout from './_Layout'
 import Table from '../components/Table'
+import Pagination from '../components/Pagination'
 import { mockApi } from '../services/mockApi'
 
 export default function CustomersPage() {
   const [customers, setCustomers] = useState<any[]>([])
   useEffect(() => setCustomers(mockApi.getCustomers()), [])
+  const [page, setPage] = useState(1)
+  const pageSize = 10
+
+  const totalPages = Math.max(1, Math.ceil(customers.length / pageSize))
+  const paginated = customers.slice((page - 1) * pageSize, page * pageSize)
+
+  React.useEffect(() => setPage((p) => Math.min(p, totalPages)), [totalPages])
 
   const columns = [
     { key: 'name', title: 'Name', render: (r: any) => r.name },
@@ -22,7 +31,8 @@ export default function CustomersPage() {
           <h2 className="text-xl font-semibold">Customers</h2>
         </div>
 
-        <Table columns={columns} data={customers} />
+        <Table columns={columns} data={paginated} />
+        <Pagination page={page} totalPages={totalPages} onPage={(p: number) => setPage(p)} />
       </div>
     </Layout>
   )

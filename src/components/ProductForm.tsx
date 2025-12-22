@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 export default function ProductForm({ product, onSave, onCancel }: { product?: any; onSave: (p: any) => void; onCancel: () => void }) {
   const [name, setName] = useState(product?.name || '')

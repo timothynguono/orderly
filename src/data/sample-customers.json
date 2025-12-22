@@ -1,14 +1,32 @@
 [
-  {
-    "id": "cus_001",
-    "name": "Ava Walker",
-    "email": "ava.walker@example.com",
-    "status": "Returning"
-  },
-  {
-    "id": "cus_002",
-    "name": "Liam Chen",
-    "email": "liam.chen@example.com",
-    "status": "New"
-  }
+  { "id": "cus_001", "name": "Ava Walker", "email": "ava.walker@example.com", "status": "Returning" },
+  { "id": "cus_002", "name": "Liam Chen", "email": "liam.chen@example.com", "status": "New" },
+  { "id": "cus_003", "name": "Olivia Martin", "email": "olivia.martin@example.com", "status": "Returning" },
+  { "id": "cus_004", "name": "Noah Patel", "email": "noah.patel@example.com", "status": "New" },
+  { "id": "cus_005", "name": "Emma Garcia", "email": "emma.garcia@example.com", "status": "Returning" },
+  { "id": "cus_006", "name": "Lucas Müller", "email": "lucas.muller@example.com", "status": "Returning" },
+  { "id": "cus_007", "name": "Mia Rossi", "email": "mia.rossi@example.com", "status": "Returning" },
+  { "id": "cus_008", "name": "Ethan Kim", "email": "ethan.kim@example.com", "status": "New" },
+  { "id": "cus_009", "name": "Sophia López", "email": "sophia.lopez@example.com", "status": "VIP" },
+  { "id": "cus_010", "name": "James Brown", "email": "james.brown@example.com", "status": "Returning" },
+  { "id": "cus_011", "name": "Isabella Silva", "email": "isabella.silva@example.com", "status": "New" },
+  { "id": "cus_012", "name": "Benjamin Wilson", "email": "ben.wilson@example.com", "status": "Returning" },
+  { "id": "cus_013", "name": "Charlotte Nguyen", "email": "charlotte.nguyen@example.com", "status": "Returning" },
+  { "id": "cus_014", "name": "Logan Johnson", "email": "logan.johnson@example.com", "status": "Churned" },
+  { "id": "cus_015", "name": "Amelia Davis", "email": "amelia.davis@example.com", "status": "Returning" },
+  { "id": "cus_016", "name": "Elijah Garcia", "email": "elijah.garcia@example.com", "status": "New" },
+  { "id": "cus_017", "name": "Harper Thompson", "email": "harper.thompson@example.com", "status": "VIP" },
+  { "id": "cus_018", "name": "Alexander White", "email": "alex.white@example.com", "status": "Returning" },
+  { "id": "cus_019", "name": "Evelyn Young", "email": "evelyn.young@example.com", "status": "New" },
+  { "id": "cus_020", "name": "Daniel Hall", "email": "daniel.hall@example.com", "status": "Returning" },
+  { "id": "cus_021", "name": "Abigail King", "email": "abigail.king@example.com", "status": "Returning" },
+  { "id": "cus_022", "name": "Matthew Wright", "email": "matthew.wright@example.com", "status": "New" },
+  { "id": "cus_023", "name": "Zoey Scott", "email": "zoey.scott@example.com", "status": "Returning" },
+  { "id": "cus_024", "name": "Samuel Baker", "email": "samuel.baker@example.com", "status": "Returning" },
+  { "id": "cus_025", "name": "Lily Adams", "email": "lily.adams@example.com", "status": "VIP" },
+  { "id": "cus_026", "name": "Owen Nelson", "email": "owen.nelson@example.com", "status": "New" },
+  { "id": "cus_027", "name": "Hannah Carter", "email": "hannah.carter@example.com", "status": "Returning" },
+  { "id": "cus_028", "name": "Aiden Mitchell", "email": "aiden.mitchell@example.com", "status": "Returning" },
+  { "id": "cus_029", "name": "Grace Perez", "email": "grace.perez@example.com", "status": "New" },
+  { "id": "cus_030", "name": "Jacob Roberts", "email": "jacob.roberts@example.com", "status": "Returning" }
 ]
